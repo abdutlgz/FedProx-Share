@@ -1,0 +1,10 @@
+# Datasets downloaded by torchvision
+data/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# OS
+.DS_Store
